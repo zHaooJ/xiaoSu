@@ -1,5 +1,13 @@
 # 公司内部 AI 助手「小苏」
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Backend](https://img.shields.io/badge/FastAPI-Backend-009688.svg)](./apps/api)
+[![Frontend](https://img.shields.io/badge/Next.js-Frontend-111111.svg)](./apps/web)
+[![Tests](https://img.shields.io/badge/tests-52%20passed-brightgreen.svg)](./验收清单.md)
+[![Agent Eval](https://img.shields.io/badge/agent%20eval-20%2F20-brightgreen.svg)](./验收清单.md)
+
+[需求文档](./需求文档.md) · [验收清单](./验收清单.md) · [AI 使用说明](./AI_USAGE.md) · [Docker 部署](./DOCKER_DEPLOY.md) · [飞书接入](./docs/飞书接入说明.md) · [自评](./自评.md)
+
 「小苏」是一个公司内部 AI 助手 Demo。员工通过 IM 平台提问，系统自动选择文档知识库或内部工具；管理员通过 Web 后台维护文档、查看对话日志、查看工具调用和 IM 接入状态。
 
 ## 功能状态

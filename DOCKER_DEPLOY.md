@@ -1,5 +1,12 @@
 # Docker 部署说明
 
+| 项目 | 内容 |
+| --- | --- |
+| 文档类型 | 部署说明 |
+| 项目 | 公司内部 AI 助手「小苏」 |
+| License | [MIT](./LICENSE) |
+| 相关文档 | [README](./README.md) · [飞书接入说明](./docs/飞书接入说明.md) |
+
 ## 1. 准备环境
 
 Windows 服务器安装 Docker Desktop，并确认 Docker Compose 可用：
