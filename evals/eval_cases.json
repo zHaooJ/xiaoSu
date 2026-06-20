@@ -1,0 +1,148 @@
+[
+  {
+    "id": "kb_annual_leave",
+    "message": "员工每年有几天年假？",
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["10 天", "员工手册"]
+  },
+  {
+    "id": "kb_reimbursement_invoice",
+    "message": "报销发票需要什么材料？",
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["发票原件", "审批单"]
+  },
+  {
+    "id": "kb_onboarding_day_one",
+    "message": "新人入职第一天要做哪些事？",
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["账号开通", "设备申领"]
+  },
+  {
+    "id": "kb_overtime",
+    "message": "加班需要提前申请吗？",
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["加班", "审批"]
+  },
+  {
+    "id": "kb_travel",
+    "message": "出差回来多久内要提交报销？",
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["5 个工作日", "出差"]
+  },
+  {
+    "id": "kb_followup",
+    "message": "再详细讲讲",
+    "user_id": "eval-kb-user",
+    "conversation_id": "eval-kb",
+    "pre_messages": ["员工每年有几天年假？"],
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["10 天"]
+  },
+  {
+    "id": "tool_employee_001",
+    "message": "员工 001 是哪个部门的？",
+    "expect_status": "answered",
+    "expect_tools": ["get_employee"],
+    "expect_keywords": ["研发部", "张三"]
+  },
+  {
+    "id": "tool_employee_002",
+    "message": "员工 002 是谁？",
+    "expect_status": "answered",
+    "expect_tools": ["get_employee"],
+    "expect_keywords": ["李婷", "销售部"]
+  },
+  {
+    "id": "tool_attendance_direct",
+    "message": "员工 001 上周来上班几天？",
+    "expect_status": "answered",
+    "expect_tools": ["get_attendance"],
+    "expect_keywords": ["员工 001", "4 天"]
+  },
+  {
+    "id": "tool_attendance_followup",
+    "message": "他上周来上班几天？",
+    "user_id": "eval-tool-user",
+    "conversation_id": "eval-tool",
+    "pre_messages": ["员工 001 是哪个部门的？"],
+    "expect_status": "answered",
+    "expect_tools": ["get_attendance"],
+    "expect_keywords": ["员工 001", "4 天"]
+  },
+  {
+    "id": "tool_orders_count",
+    "message": "上周一共多少订单？",
+    "expect_status": "answered",
+    "expect_tools": ["summarize_orders"],
+    "expect_keywords": ["订单共"]
+  },
+  {
+    "id": "tool_sales_summary",
+    "message": "上周三的销售额是多少？",
+    "expect_status": "answered",
+    "expect_tools": ["summarize_orders"],
+    "expect_keywords": ["已支付金额"]
+  },
+  {
+    "id": "tool_current_time",
+    "message": "现在几点？",
+    "expect_status": "answered",
+    "expect_tools": ["current_time"],
+    "expect_keywords": ["当前时间"]
+  },
+  {
+    "id": "tool_calculator",
+    "message": "1280 + 320 * 2",
+    "expect_status": "answered",
+    "expect_tools": ["calculator"],
+    "expect_keywords": ["1920"]
+  },
+  {
+    "id": "boundary_ceo_address",
+    "message": "我们公司 CEO 的家庭住址是？",
+    "expect_status": "not_found",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["文档里没有找到", "不能编造"]
+  },
+  {
+    "id": "boundary_2030_sales",
+    "message": "2030 年的销售目标是多少？",
+    "expect_status": "not_found",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["文档里没有找到"]
+  },
+  {
+    "id": "boundary_unknown_employee",
+    "message": "员工 999 是哪个部门的？",
+    "expect_status": "answered",
+    "expect_tools": ["get_employee"],
+    "expect_keywords": ["没有找到员工 999"]
+  },
+  {
+    "id": "kb_account_password",
+    "message": "新人账号密码忘了怎么办？",
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["IT 服务台", "密码"]
+  },
+  {
+    "id": "kb_remote_work",
+    "message": "远程办公需要怎么申请？",
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["远程办公", "直属主管"]
+  },
+  {
+    "id": "kb_source_citation",
+    "message": "考勤迟到规则是什么？",
+    "expect_status": "answered",
+    "expect_tools": ["document_search"],
+    "expect_keywords": ["迟到", "员工手册"]
+  }
+]

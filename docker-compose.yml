@@ -1,0 +1,58 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    env_file:
+      - .env
+    environment:
+      API_HOST: 0.0.0.0
+      API_PORT: 8020
+      LOG_DIR: /app/logs
+      UPLOAD_DIR: /app/data/uploads
+      VECTORSTORE_DIR: /app/data/vectorstore
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    ports:
+      - "8020:8020"
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+      args:
+        NEXT_PUBLIC_API_BASE_URL: ${PUBLIC_BASE_URL:-http://127.0.0.1:8020}
+    environment:
+      WEB_HOST: 0.0.0.0
+      WEB_PORT: 3020
+      INTERNAL_API_BASE_URL: http://api:8020
+      NEXT_PUBLIC_API_BASE_URL: ${PUBLIC_BASE_URL:-http://127.0.0.1:8020}
+    ports:
+      - "3020:3020"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2-alpine
+    profiles:
+      - https
+    environment:
+      PUBLIC_DOMAIN: ${PUBLIC_DOMAIN:-jinsense.com}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+      - web
+    restart: unless-stopped
+
+volumes:
+  caddy_data:
+  caddy_config:

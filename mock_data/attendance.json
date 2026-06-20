@@ -1,0 +1,17 @@
+[
+  {"emp_id": "001", "date": "2026-06-08", "check_in": "09:05", "check_out": "18:35", "status": "present"},
+  {"emp_id": "001", "date": "2026-06-09", "check_in": "09:20", "check_out": "18:40", "status": "late"},
+  {"emp_id": "001", "date": "2026-06-10", "check_in": "09:00", "check_out": "20:10", "status": "overtime"},
+  {"emp_id": "001", "date": "2026-06-11", "check_in": "09:12", "check_out": "18:22", "status": "present"},
+  {"emp_id": "001", "date": "2026-06-12", "check_in": null, "check_out": null, "status": "absent"},
+  {"emp_id": "002", "date": "2026-06-08", "check_in": "08:58", "check_out": "18:04", "status": "present"},
+  {"emp_id": "002", "date": "2026-06-09", "check_in": "09:01", "check_out": "18:18", "status": "present"},
+  {"emp_id": "003", "date": "2026-06-10", "check_in": "09:03", "check_out": "18:09", "status": "present"},
+  {"emp_id": "004", "date": "2026-06-10", "check_in": "09:35", "check_out": "18:30", "status": "late"},
+  {"emp_id": "005", "date": "2026-06-11", "check_in": "08:55", "check_out": "21:25", "status": "overtime"},
+  {"emp_id": "006", "date": "2026-06-11", "check_in": "09:02", "check_out": "18:16", "status": "present"},
+  {"emp_id": "007", "date": "2026-06-12", "check_in": "09:08", "check_out": "18:12", "status": "present"},
+  {"emp_id": "008", "date": "2026-06-12", "check_in": null, "check_out": null, "status": "leave"},
+  {"emp_id": "009", "date": "2026-06-12", "check_in": "09:15", "check_out": "19:00", "status": "late"},
+  {"emp_id": "010", "date": "2026-06-12", "check_in": null, "check_out": null, "status": "inactive"}
+]

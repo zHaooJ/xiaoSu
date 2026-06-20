@@ -1,0 +1,13 @@
+{$PUBLIC_DOMAIN} {
+    handle /api/* {
+        reverse_proxy api:8020
+    }
+
+    handle /health {
+        reverse_proxy api:8020
+    }
+
+    handle {
+        reverse_proxy web:3020
+    }
+}

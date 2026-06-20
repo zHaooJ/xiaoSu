@@ -1,0 +1,16 @@
+.git
+.corepack
+.pnpm-store
+.uv-cache
+.venv
+apps/api/.venv
+apps/api/__pycache__
+apps/api/src/**/*.egg-info
+apps/web/.next
+apps/web/node_modules
+data/uploads/*
+!data/uploads/.gitkeep
+data/vectorstore/*
+!data/vectorstore/.gitkeep
+logs/*
+.env

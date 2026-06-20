@@ -1,0 +1,12 @@
+[
+  {"id": "001", "name": "张三", "dept": "研发部", "level": "P5", "title": "后端工程师", "status": "active"},
+  {"id": "002", "name": "李婷", "dept": "销售部", "level": "P4", "title": "销售经理", "status": "active"},
+  {"id": "003", "name": "王磊", "dept": "财务部", "level": "P4", "title": "会计", "status": "active"},
+  {"id": "004", "name": "赵敏", "dept": "人力资源部", "level": "P5", "title": "HRBP", "status": "active"},
+  {"id": "005", "name": "陈晨", "dept": "研发部", "level": "P6", "title": "前端负责人", "status": "active"},
+  {"id": "006", "name": "刘洋", "dept": "产品部", "level": "P5", "title": "产品经理", "status": "active"},
+  {"id": "007", "name": "周宁", "dept": "运营部", "level": "P3", "title": "运营专员", "status": "active"},
+  {"id": "008", "name": "孙悦", "dept": "客服部", "level": "P3", "title": "客服专员", "status": "active"},
+  {"id": "009", "name": "何伟", "dept": "销售部", "level": "P5", "title": "大客户经理", "status": "active"},
+  {"id": "010", "name": "吴迪", "dept": "研发部", "level": "P4", "title": "测试工程师", "status": "inactive"}
+]

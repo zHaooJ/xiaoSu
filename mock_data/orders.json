@@ -1,0 +1,14 @@
+[
+  {"id": "O20260608001", "amount": 1280.0, "date": "2026-06-08", "customer": "A 公司", "status": "paid"},
+  {"id": "O20260608002", "amount": 560.0, "date": "2026-06-08", "customer": "B 公司", "status": "paid"},
+  {"id": "O20260609001", "amount": 2300.0, "date": "2026-06-09", "customer": "C 公司", "status": "paid"},
+  {"id": "O20260610001", "amount": 980.0, "date": "2026-06-10", "customer": "D 公司", "status": "refunded"},
+  {"id": "O20260610002", "amount": 4200.0, "date": "2026-06-10", "customer": "E 公司", "status": "paid"},
+  {"id": "O20260611001", "amount": 760.0, "date": "2026-06-11", "customer": "F 公司", "status": "paid"},
+  {"id": "O20260612001", "amount": 3100.0, "date": "2026-06-12", "customer": "G 公司", "status": "paid"},
+  {"id": "O20260613001", "amount": 1500.0, "date": "2026-06-13", "customer": "H 公司", "status": "pending"},
+  {"id": "O20260614001", "amount": 880.0, "date": "2026-06-14", "customer": "I 公司", "status": "paid"},
+  {"id": "O20260615001", "amount": 1999.0, "date": "2026-06-15", "customer": "J 公司", "status": "paid"},
+  {"id": "O20260615002", "amount": 450.0, "date": "2026-06-15", "customer": "A 公司", "status": "refunded"},
+  {"id": "O20260616001", "amount": 6200.0, "date": "2026-06-16", "customer": "K 公司", "status": "paid"}
+]
